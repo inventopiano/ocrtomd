@@ -33,6 +33,7 @@ Pick the model that fits the page:
 - **GLM-OCR** — general text and tables, fast.
 - **PaddleOCR-VL 1.6** — difficult scans, multi-column layouts, 100+ languages.
 - **MinerU2.5-Pro** — complex layouts and tables in a single pass.
+- **Xiaomi-OCR-0** — compact model for real-world pages, tables and formulas.
 - **DeepSeek-OCR** — challenging pages and blank-page detection.
 
 Models are downloaded once from Hugging Face and stay on disk.
